@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Converter</title>
+</head>
+<script src="main.js"></script>
+<body>
+    <div>
+        <div>
+            <input id="field1" placeholder="enter number">
+            <p>from</p>
+            <select id="select1">
+                <option value="10">Decimal</option>
+                <option value="2">Binary</option>
+                <option value="8">Octal</option>
+                <option value="16">Hexadecimal</option>
+            </select>
+            <p>to</p>
+            <select id="select2">
+                <option value="10">Decimal</option>
+                <option value="2">Binary</option>
+                <option value="8">Octal</option>
+                <option value="16">Hexadecimal</option>
+            </select>
+        </div>
+
+        <div>
+            <button onclick="convert()">Convert</button>
+            <t2 id="result_text">Result</t2>
+        </div>
+    </div>
+</body>
+</html>
